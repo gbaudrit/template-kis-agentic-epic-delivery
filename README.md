@@ -36,18 +36,59 @@ A deferred automated UX coverage Feature, if needed, is separate from this hiera
 
 ## Start here
 
-1. Copy the contents to your project, preserving its own technical instructions. If GitHub template mode has been enabled on this repo, you can also use GitHub's template creation flow.
-2. Follow [GitHub configuration](docs/github-configuration.md) to install native types and Review Task labels, confirm supported native statuses and relationships, and enable the required issue features.
-3. Give your planning agent [AGENTS.md](AGENTS.md) and an initial product need. Ask it to frame a root Epic first, not to start coding.
+1. Copy the `.agentic/epic-delivery/` module, the GitHub issue forms and configuration manifests, and `scripts/sync_labels.py` into your project. Merge the Epic Delivery entry into the root `AGENTS.md`; preserve any existing project instructions and other active workflows. If GitHub template mode has been enabled, you can also use its template creation flow. Do not overwrite conflicting repository files without review.
+2. Follow [GitHub configuration](.agentic/epic-delivery/github-configuration.md) to install native types and Review Task labels, confirm supported native statuses and relationships, and enable the required issue features.
+3. Give your planning agent [AGENTS.md](AGENTS.md), ensure it reads the [Epic Delivery workflow](.agentic/epic-delivery/INSTRUCTIONS.md), and provide an initial product need. Ask it to frame a root Epic first, not to start coding.
 4. Approve the architecture and plan. Delegate by Stage/Task Group, monitor native statuses, and retain independent review and maintainer acceptance.
 5. Validate and integrate qualified Features and the consolidated Epic; assign milestones only for planned deliveries.
 
+## Modular installation
+
+```text
+AGENTS.md                          # shared entry point; merge with project instructions
+.agentic/
+  epic-delivery/
+    INSTRUCTIONS.md                # mandatory workflow rules
+    issue-structure.md
+    delivery-workflow.md
+    agent-responsibilities.md
+    github-configuration.md
+.github/                           # GitHub-native forms and configuration
+scripts/sync_labels.py             # explicit label setup
+```
+
+Each future workflow can live in its own `.agentic/<workflow-name>/` module and register its own entry in `AGENTS.md`. Keep only project-specific rules and active workflow references in the root. The module contains the authoritative policy; do not duplicate it in agent-specific files.
+
+## Agent compatibility
+
+The repository has one shared entry point, `AGENTS.md`. The Epic Delivery policy lives in [`.agentic/epic-delivery/INSTRUCTIONS.md`](.agentic/epic-delivery/INSTRUCTIONS.md), not in vendor-specific instruction files. An agent must explicitly open it and the referenced documents before executing relevant work.
+
+| Environment | How to load the shared entry point |
+| --- | --- |
+| [Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md) | Reads repository `AGENTS.md` through its instruction discovery. |
+| [Claude Code](https://code.claude.com/docs/en/memory) | Current versions support `AGENTS.md` when project instruction settings allow it. If an existing `CLAUDE.md` takes precedence or an older version does not load it, import `@AGENTS.md` in that file or enable both instruction types in your client. |
+| [GitHub Copilot](https://docs.github.com/en/copilot/reference/custom-instructions-support) | Supported agent modes, including Copilot CLI and cloud agent, can load `AGENTS.md`. Check the particular IDE or feature: some modes use `.github/copilot-instructions.md` and do not automatically load the shared file. For those modes, configure a small local adapter where supported, or explicitly supply the required instructions. |
+| [Gemini CLI](https://geminicli.com/docs/cli/gemini-md/) | Add `AGENTS.md` to the configured context filenames if it is not already discovered. |
+
+For Gemini CLI, merge the relevant setting into an existing user or project settings file (preserve other configured filenames and settings):
+
+```json
+{
+  "context": {
+    "fileName": ["AGENTS.md", "GEMINI.md"]
+  }
+}
+```
+
+No vendor-specific instruction files or settings are installed by this template. Verify the shared instructions are active in your session (for example via the agent's instruction/context inspection feature), then confirm the agent can open the active workflow and its references. Compatibility with a file name does not guarantee compliance or GitHub mutation capabilities.
+
 ## Reference
 
-- [Issue structure, naming, form selection and native relationships](docs/issue-structure.md)
-- [Delivery workflow, branch targets, status and closure gates](docs/delivery-workflow.md)
-- [Agent responsibilities, review and remediation](docs/agent-responsibilities.md)
-- [GitHub configuration](docs/github-configuration.md)
+- [Epic Delivery instructions](.agentic/epic-delivery/INSTRUCTIONS.md)
+- [Issue structure, naming, form selection and native relationships](.agentic/epic-delivery/issue-structure.md)
+- [Delivery workflow, branch targets, status and closure gates](.agentic/epic-delivery/delivery-workflow.md)
+- [Agent responsibilities, review and remediation](.agentic/epic-delivery/agent-responsibilities.md)
+- [GitHub configuration](.agentic/epic-delivery/github-configuration.md)
 - [Issue forms](.github/ISSUE_TEMPLATE/) and [Review Task label manifest](.github/labels.json)
 - [Live demonstration repository](https://github.com/gbaudrit/demo-agentic-epic-delivery)
 

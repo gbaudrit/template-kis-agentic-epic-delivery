@@ -4,15 +4,15 @@ The repository files define the workflow, but do not grant permissions or create
 
 ## 1. Repository and native types
 
-Enable Issues and the relevant native issue features. Create or verify the exact native issue types defined in [issue-types.json](../.github/issue-types.json) in the issue-type settings exposed by your GitHub account or organization. Do not create duplicates of Task, Bug or Feature. The colors are suggestions, not routing keys. Keep spelling and capitalization of `Review Task` and `Task Group`.
+Enable Issues and the relevant native issue features. Create or verify the exact native issue types defined in [issue-types.json](../../.github/issue-types.json) in the issue-type settings exposed by your GitHub account or organization. Do not create duplicates of Task, Bug or Feature. The colors are suggestions, not routing keys. Keep spelling and capitalization of `Review Task` and `Task Group`.
 
-Enable private vulnerability reporting if available; otherwise agree a private reporting channel. The [security policy](../SECURITY.md) applies regardless.
+Enable private vulnerability reporting if available; otherwise agree a private reporting channel. The [security policy](../../SECURITY.md) applies regardless.
 
 Native issue types, statuses, relationships and template selection may depend on the account and client capabilities. Check that the selected forms assign the intended types and labels. Every issue form fixes its native type; verify it after creation. If a capability is unavailable, report the gap; do not silently substitute status/type labels or claim native relationships exist.
 
 ## 2. Labels
 
-The [label manifest](../.github/labels.json) defines only Review Task families and their specializations. Native issue types and statuses provide the core classification and lifecycle. Project-specific labels such as area or priority are outside the template.
+The [label manifest](../../.github/labels.json) defines only Review Task families and their specializations. Native issue types and statuses provide the core classification and lifecycle. Project-specific labels such as area or priority are outside the template.
 
 Install the manifest labels for Review Tasks. With authenticated GitHub CLI and Python 3, from the repository root:
 
