@@ -1,6 +1,10 @@
-# Agentic Epic Delivery
+# KIS Agentic — Epic Delivery
 
 A reusable GitHub-native delivery workflow for human-led multi-agent software development. Agents share an explicit issue hierarchy, real execution prerequisites, evidence-based completion gates and separate implementation and review responsibilities. No specific coding agent, language, framework or GitHub Project is required.
+
+## Keep It Simple
+
+KIS means selecting the simplest delivery structure appropriate to the initiative. Use only genuine Features, Stages, Tasks, optional Task Groups and dependencies. Keep necessary independent qualification and verified integration; avoid artificial decomposition or process for its own sake.
 
 ## Why this template?
 
@@ -90,7 +94,7 @@ No vendor-specific instruction files or settings are installed by this template.
 - [Agent responsibilities, review and remediation](.agentic/epic-delivery/agent-responsibilities.md)
 - [GitHub configuration](.agentic/epic-delivery/github-configuration.md)
 - [Issue forms](.github/ISSUE_TEMPLATE/) and [Review Task label manifest](.github/labels.json)
-- [Live demonstration repository](https://github.com/gbaudrit/demo-agentic-epic-delivery)
+- [Live demonstration repository](https://github.com/gbaudrit/demo-kis-agentic-epic-delivery)
 
 ## License
 

@@ -1,6 +1,17 @@
-# Epic Delivery — workflow instructions
+# KIS Agentic — Epic Delivery instructions
 
 These mandatory workflow instructions govern planning, execution, qualification and delivery of software with human and AI collaborators. They are independent of language, framework, agent vendor and GitHub Projects.
+
+## Keep It Simple (KIS)
+
+Use the simplest delivery structure that makes ownership, dependencies, progress and qualification unambiguous. Structure is a means to deliver software, not an outcome in itself.
+
+- Frame one coherent Epic and only genuinely independent Features; do not create artificial Features or divide one implementation responsibility into multiple Stages.
+- Prefer direct Tasks or Review Tasks. Create a Task Group only for a meaningful shared outcome, handoff or delegation boundary.
+- Model dependencies at the smallest real prerequisite; do not repeat inherited relationships or maintain parallel status systems.
+- Select review Tasks proportionate to the actual scope and risk. Avoid speculative work, redundant coordination, repeated evidence and unnecessary documentation.
+- Prefer the smallest coherent implementation and reuse existing capabilities before introducing abstractions or new components.
+- Keep required planning, security, applicable UX acceptance, evidence and delivery gates intact. Simplicity never justifies bypassing an applicable acceptance or safety requirement.
 
 ## Required reading
 
