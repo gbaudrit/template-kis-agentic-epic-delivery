@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Epic",
+    "color": "purple",
+    "description": "A strategic initiative grouping one or more Features toward a common outcome, with planning and delivery validation."
+  },
+  {
+    "name": "Feature",
+    "color": "blue",
+    "description": "An independently deliverable and qualifiable capability."
+  },
+  {
+    "name": "Stage",
+    "color": "green",
+    "description": "A coordinated delivery responsibility grouping work, with explicit prerequisites and completion criteria."
+  },
+  {
+    "name": "Task Group",
+    "color": "orange",
+    "description": "An optional cohesive and delegable group of related Tasks or Review Tasks within a Stage."
+  },
+  {
+    "name": "Task",
+    "color": "yellow",
+    "description": "An independently executable piece of engineering work producing or changing a deliverable."
+  },
+  {
+    "name": "Review Task",
+    "color": "gray",
+    "description": "Independent evidence-based qualification of a defined deliverable, with findings and a recorded conclusion."
+  },
+  {
+    "name": "Bug",
+    "color": "red",
+    "description": "An existing defect, including confirmed findings requiring corrective work."
+  }
+]

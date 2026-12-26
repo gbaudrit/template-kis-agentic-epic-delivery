@@ -1,0 +1,51 @@
+name: Epic
+description: Frame a development initiative with an explicit outcome and delivery strategy.
+type: Epic
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use a short capability-oriented noun phrase. Create exactly one root Epic, even for one initial Feature. Attach the required architecture and planning Stage, integration preparation Stage and direct Epic delivery validation Review Task. Defer detailed Feature work until planning acceptance.
+  - type: textarea
+    id: need
+    attributes:
+      label: Problem or need
+      description: Who needs this initiative and why?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome
+      description: State the common outcome and observable aggregate success criteria.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and exclusions
+      description: Initial scope, constraints, and known open decisions.
+    validations:
+      required: true
+  - type: textarea
+    id: delivery
+    attributes:
+      label: Delivery strategy
+      description: Final main target, proposed temporary integration target if justified, and planned release if known.
+    validations:
+      required: true
+  - type: textarea
+    id: features
+    attributes:
+      label: Initial Features and required Stages
+      description: Known Features, native child references once created, planning, integration preparation and final validation. Do not prescribe unnecessary decomposition before framing.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Observable criteria, aggregate validation strategy, dependencies and unresolved decisions.
+    validations:
+      required: true

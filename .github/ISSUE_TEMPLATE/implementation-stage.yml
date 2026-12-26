@@ -1,0 +1,68 @@
+name: Implementation - Stage
+description: Coordinate the single implementation Stage of an implementation Feature.
+title: "CAPABILITY implementation"
+type: Stage
+labels: [technical-task]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Attach directly under the Feature. Do not create additional implementation Stages for technical slices. Use Tasks and justified optional Task Groups; model dependencies at the smallest real prerequisite. The security and applicable UX review Stages depend on this Stage.
+  - type: input
+    id: feature
+    attributes:
+      label: Owning Feature
+      description: Issue reference; attach as a native Sub-issue.
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Responsible owner
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and exclusions
+    validations:
+      required: true
+  - type: textarea
+    id: delivery
+    attributes:
+      label: Implementation and Feature delivery targets
+      description: Record both targets if distinct; include PR context and milestone if assigned.
+    validations:
+      required: true
+  - type: textarea
+    id: work
+    attributes:
+      label: Tasks, groups and genuine prerequisites
+      description: Link existing work and attach native relationships; avoid duplicating inherited blockers.
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Completion criteria
+      value: |
+        - [ ] Required child Tasks and Task Groups are Done or explicitly excepted.
+        - [ ] Acceptance criteria and required tests, regressions and applicable smoke checks are evidenced.
+        - [ ] Complete implementation is incorporated into the designated implementation target.
+        - [ ] Candidate revision, delivered PRs, evidence, limitations and handoff are recorded.
+        - [ ] Newly eligible review work is reevaluated.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Result and evidence
+      description: Record actual validation, revision and integration evidence. Pending is not Done.
+      value: |
+        - Candidate revision:
+        - PRs and integration target:
+        - Checks and results:
+        - Exceptions or limitations:
+        - Handoff:
+    validations:
+      required: true
