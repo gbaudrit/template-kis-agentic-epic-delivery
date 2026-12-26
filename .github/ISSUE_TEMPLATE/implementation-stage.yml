@@ -2,7 +2,6 @@ name: Implementation - Stage
 description: Coordinate the single implementation Stage of an implementation Feature.
 title: "CAPABILITY implementation"
 type: Stage
-labels: [technical-task]
 body:
   - type: markdown
     attributes:

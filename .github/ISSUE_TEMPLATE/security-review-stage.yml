@@ -3,8 +3,6 @@ name: "Security review — Stage"
 description: "Coordinate and record scoped security assurance for an implementation Feature."
 title: "CAPABILITY security review"
 type: "Stage"
-labels:
-  - "technical-task"
 body:
   - type: "markdown"
     attributes:

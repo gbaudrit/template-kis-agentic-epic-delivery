@@ -3,8 +3,6 @@ name: "UX review - Stage"
 description: "Coordinate independent user experience qualification and explicit maintainer acceptance."
 title: "CAPABILITY UX review"
 type: "Stage"
-labels:
-  - "technical-task"
 body:
   - type: "markdown"
     attributes:

@@ -1,7 +1,6 @@
 name: Epic
 description: Frame a development initiative with an explicit outcome and delivery strategy.
 type: Epic
-labels: [enhancement]
 body:
   - type: markdown
     attributes:

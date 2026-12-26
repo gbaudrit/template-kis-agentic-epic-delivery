@@ -3,8 +3,6 @@ name: "Remediation - Stage"
 description: "Coordinate confirmed corrective Bugs discovered during Feature or transverse Epic qualification."
 title: "CAPABILITY remediation"
 type: "Stage"
-labels:
-  - "technical-task"
 body:
   - type: "markdown"
     attributes:
@@ -50,7 +48,7 @@ body:
       label: "Acceptance criteria"
       description: "Preserve mandatory criteria."
       value: |-
-        - [ ] Reuse existing confirmed defects and attach required Bugs as native Sub-issues with bug label and same milestone when assigned.
+        - [ ] Reuse existing confirmed defects and attach required Bugs as native Sub-issues with the same milestone when assigned.
         - [ ] Link each blocking Bug natively to its affected Review Task(s); optionally relate it to the originating implementation Task. Do not create circular prerequisites.
         - [ ] Coordinate verified corrections with required tests and merge into the designated target; close each Bug after its own correction gates, not after closure of its blocked Review Task.
         - [ ] Record delivered corrections, their revisions and any explicit maintainer-approved exceptions; notify discovering reviewers to reassess affected evidence.

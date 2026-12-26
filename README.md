@@ -37,7 +37,7 @@ A deferred automated UX coverage Feature, if needed, is separate from this hiera
 ## Start here
 
 1. Copy the contents to your project, preserving its own technical instructions. If GitHub template mode has been enabled on this repo, you can also use GitHub's template creation flow.
-2. Follow [GitHub configuration](docs/github-configuration.md) to install native types and labels, confirm supported native statuses and relationships, and enable the required issue features.
+2. Follow [GitHub configuration](docs/github-configuration.md) to install native types and Review Task labels, confirm supported native statuses and relationships, and enable the required issue features.
 3. Give your planning agent [AGENTS.md](AGENTS.md) and an initial product need. Ask it to frame a root Epic first, not to start coding.
 4. Approve the architecture and plan. Delegate by Stage/Task Group, monitor native statuses, and retain independent review and maintainer acceptance.
 5. Validate and integrate qualified Features and the consolidated Epic; assign milestones only for planned deliveries.
@@ -48,7 +48,7 @@ A deferred automated UX coverage Feature, if needed, is separate from this hiera
 - [Delivery workflow, branch targets, status and closure gates](docs/delivery-workflow.md)
 - [Agent responsibilities, review and remediation](docs/agent-responsibilities.md)
 - [GitHub configuration](docs/github-configuration.md)
-- [Issue forms](.github/ISSUE_TEMPLATE/) and [label manifest](.github/labels.json)
+- [Issue forms](.github/ISSUE_TEMPLATE/) and [Review Task label manifest](.github/labels.json)
 - [Live demonstration repository](https://github.com/gbaudrit/demo-agentic-epic-delivery)
 
 This template was derived from the workflow practiced on Agentstration; see [provenance and license terms](NOTICE.md).

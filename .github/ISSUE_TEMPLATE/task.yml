@@ -1,0 +1,125 @@
+# Adapted from Agentstration (Apache-2.0); see NOTICE.md.
+name: Task
+description: Define independently executable engineering work with a verifiable deliverable.
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for native Task, whether functional, technical, architectural, documentation, testing or integration work. Prefer a short action-oriented title and attach the Task beneath its owning Stage or optional Task Group. Use a direct child of a standalone Feature only when the documented exceptions apply.
+        Use Review Task forms for independent evidence-only qualification and the Bug form for confirmed defects. Do not set a role or status label; the native issue type and status are authoritative.
+        Record the smallest genuine prerequisites and use native dependencies. A Task closes only when its acceptance criteria, validation and applicable delivery to the designated target are evidenced.
+        For a deferred automated UX scenario, attach the Task directly beneath its standalone UX coverage Feature, not the implementation Feature or Epic. Link the implementation issue as a native prerequisite, and start only after verified implementation closure, applicable maintainer UX acceptance and integration of the implementation into its designated target.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Work category
+      options:
+        - Functional implementation
+        - Architecture
+        - Refactoring
+        - Performance
+        - Testing
+        - Deferred UX coverage scenario
+        - Security
+        - Technical debt
+        - Technical documentation
+        - Developer experience
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Area
+      description: Name the affected component, capability, or cross-cutting scope.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Describe why this work is needed and the requirement it addresses.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Explain the concrete consequences if the problem remains unresolved.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome
+      description: Describe the observable deliverable after completion.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Identify the components and responsibilities included in the change.
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: Optional. Identify related work that is deliberately excluded.
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Link genuine prerequisite issues, pull requests, decisions, or constraints; use native dependencies for execution prerequisites.
+  - type: textarea
+    id: guidance
+    attributes:
+      label: Implementation guidance
+      description: Optional. Record relevant boundaries or constraints without over-prescribing the solution.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Optional. Which alternatives were considered, and why are they not preferred?
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: Provide observable, testable conditions for completion.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Tests and validation
+      description: Describe the required tests and evidence. For an automated UX scenario, specify prerequisites, user actions, success and expected-failure assertions.
+    validations:
+      required: true
+  - type: textarea
+    id: delivery
+    attributes:
+      label: Delivery target and evidence
+      description: Identify the designated delivery target and record actual PR, commit and validation evidence when available.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Optional. Add measurements, code references, diagrams, ADRs, or related discussions.
+  - type: upload
+    id: attachments
+    attributes:
+      label: Attachments
+      description: Optional. Add diagrams, profiles, sanitized logs, or supporting documents.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Preliminary checks
+      options:
+        - label: I searched for an existing issue covering this work.
+          required: true

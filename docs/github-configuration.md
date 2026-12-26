@@ -8,13 +8,13 @@ Enable Issues and the relevant native issue features. Create or verify the exact
 
 Enable private vulnerability reporting if available; otherwise agree a private reporting channel. The [security policy](../SECURITY.md) applies regardless.
 
-Native issue types, statuses, relationships and template selection may depend on the account and client capabilities. Check that the selected forms assign the intended types and labels. For flexible feature/technical forms choose and verify the actual native type after creation. If a capability is unavailable, report the gap; do not silently substitute status/type labels or claim native relationships exist.
+Native issue types, statuses, relationships and template selection may depend on the account and client capabilities. Check that the selected forms assign the intended types and labels. Every issue form fixes its native type; verify it after creation. If a capability is unavailable, report the gap; do not silently substitute status/type labels or claim native relationships exist.
 
 ## 2. Labels
 
-The [label manifest](../.github/labels.json) defines the classifications, priorities and review families. It intentionally excludes product-specific labels and obsolete triage/status labels.
+The [label manifest](../.github/labels.json) defines only Review Task families and their specializations. Native issue types and statuses provide the core classification and lifecycle. Project-specific labels such as area or priority are outside the template.
 
-Install only the manifest labels. With authenticated GitHub CLI and Python 3, from the repository root:
+Install the manifest labels for Review Tasks. With authenticated GitHub CLI and Python 3, from the repository root:
 
 ```sh
 python scripts/sync_labels.py OWNER/REPO
@@ -25,7 +25,7 @@ The first invocation prints the proposed changes without making writes. The seco
 
 ## 3. Forms and links
 
-Merge the versioned forms into the default branch. The repository has dedicated Epic, implementation Stage, security, UX, remediation, planning, readiness and delivery forms. Select only applicable specialization forms; do not create every Review Task mechanically.
+Merge the versioned forms into the default branch. The repository has dedicated Epic, Feature, Task, Task Group, Bug, implementation Stage, security, UX, remediation, planning, readiness and delivery forms. Select only applicable specialization forms; do not create every Review Task mechanically.
 
 Verify actual Sub-issue links, issue dependencies (Blocked by/Blocking) and nonblocking references (Related to where available). Do not rely on issue bodies or project progress as enforcement. Configure branch protection and required checks according to the host repository's own policy, with explicit maintainer approval for integration.
 

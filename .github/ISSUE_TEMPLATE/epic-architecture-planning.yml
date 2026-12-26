@@ -3,8 +3,6 @@ name: "Epic architecture and planning - Stage"
 description: "Frame an Epic, its delivery architecture, prerequisites and Feature plan before development."
 title: "CAPABILITY architecture and planning"
 type: "Stage"
-labels:
-  - "technical-task"
 body:
   - type: "markdown"
     attributes:

@@ -1,50 +1,5 @@
 [
   {
-    "name": "bug",
-    "color": "D73A4A",
-    "description": "An observed product defect."
-  },
-  {
-    "name": "enhancement",
-    "color": "A2EEEF",
-    "description": "A new capability or improvement."
-  },
-  {
-    "name": "priority:P1",
-    "color": "B60205",
-    "description": "Critical or blocking impact with no safe workaround."
-  },
-  {
-    "name": "priority:P2",
-    "color": "D93F0B",
-    "description": "Important impact with a viable workaround and no immediate critical risk."
-  },
-  {
-    "name": "priority:P3",
-    "color": "FBCA04",
-    "description": "Non-urgent improvement, localized debt, documentation, or low-impact optimization."
-  },
-  {
-    "name": "technical-task",
-    "color": "006B75",
-    "description": "Architecture, refactoring, performance, testing, security, or technical-debt work."
-  },
-  {
-    "name": "documentation",
-    "color": "0075CA",
-    "description": "Improvements or additions to documentation."
-  },
-  {
-    "name": "documentation:architecture",
-    "color": "AAAAAA",
-    "description": "Architecture documentation, diagrams, decisions, and related maintenance."
-  },
-  {
-    "name": "test-scenario-task",
-    "color": "C1EC61",
-    "description": "Work to add or improve an automated user scenario with explicit setup, actions, and assertions."
-  },
-  {
     "name": "review:security",
     "color": "B60205",
     "description": "Independent security qualification."

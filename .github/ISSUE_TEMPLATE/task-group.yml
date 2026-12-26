@@ -3,8 +3,6 @@ name: "Task Group"
 description: "Group related Tasks or Review Tasks into a cohesive, delegable unit within a Stage."
 title: "OUTCOME"
 type: "Task Group"
-labels:
-  - "technical-task"
 body:
   - type: "markdown"
     attributes:

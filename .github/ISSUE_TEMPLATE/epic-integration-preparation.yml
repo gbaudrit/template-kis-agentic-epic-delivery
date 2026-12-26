@@ -3,8 +3,6 @@ name: "Epic integration preparation - Stage"
 description: "Coordinate transverse integration work and prepare the consolidated Epic candidate."
 title: "CAPABILITY integration preparation"
 type: "Stage"
-labels:
-  - "technical-task"
 body:
   - type: "markdown"
     attributes:
