@@ -1,5 +1,3 @@
-<!-- Adapted from Agentstration (Apache-2.0); see ../NOTICE.md. -->
-
 # Delivery workflow
 
 ## Branches and closure gates

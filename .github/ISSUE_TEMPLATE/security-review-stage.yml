@@ -1,4 +1,3 @@
-# Adapted from Agentstration (Apache-2.0); see NOTICE.md.
 name: "Security review — Stage"
 description: "Coordinate and record scoped security assurance for an implementation Feature."
 title: "CAPABILITY security review"

@@ -1,4 +1,3 @@
-# Adapted from Agentstration (Apache-2.0); see NOTICE.md.
 name: "Security review — Auditability"
 description: "Record evidence-backed auditability review for an authorized Feature scope."
 title: "Review SCOPE auditability"

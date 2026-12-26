@@ -51,4 +51,6 @@ A deferred automated UX coverage Feature, if needed, is separate from this hiera
 - [Issue forms](.github/ISSUE_TEMPLATE/) and [Review Task label manifest](.github/labels.json)
 - [Live demonstration repository](https://github.com/gbaudrit/demo-agentic-epic-delivery)
 
-This template was derived from the workflow practiced on Agentstration; see [provenance and license terms](NOTICE.md).
+## License
+
+MIT — see [LICENSE](LICENSE).
